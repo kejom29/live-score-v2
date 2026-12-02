@@ -52,3 +52,4 @@ class Classement
         return $erreurs;
     }
 }
+ERREUR VOLONTAIRE
