@@ -5,7 +5,7 @@ class Classement
 {
     public static function calculer(array $matchs): array
     {
-        $equipes = [];
+        $equiphhhes = [];
         foreach ($matchs as $m) {
             foreach ([$m['dom'], $m['ext']] as $nom) {
                 if (!isset($equipes[$nom])) {
